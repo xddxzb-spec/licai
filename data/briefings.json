@@ -1,4 +1,102 @@
 {
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "title": "每日理财简报",
+    "summary": "2026-12-14理财市场关注要点：；估值方面共监测到3条相关动态；来源覆盖中国理财网、东方财富网等渠道；——DeepSeek拟2500亿美元估值冲刺科创板（东方财富网）；——国家金融监督管理总局发布《理财公司监管评级暂行办法》（中国理财网）；——关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...（中国理财网）；行业动态方面共监测到19条相关新闻；来源覆盖中国理财网、东方财富网等渠道；——A股重大调整 今日起实施！（附名单）（东方财富网）；——中央财办：要优化相关政策与维护资本市场稳定的协同联动 合力营造股市稳定的良好环境（东方财富网）；——证监会：加力发挥“国家队”稳市作用 支持中央汇金公司发挥类“平准基金”功能（东方财富网）",
+    "sections": [
+      {
+        "title": "理财估值新闻",
+        "items": [
+          {
+            "id": "f38dd044bc6b",
+            "title": "DeepSeek拟2500亿美元估值冲刺科创板",
+            "text": "DeepSeek拟2500亿美元估值冲刺科创板",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://topic.eastmoney.com/detail/dpskncckcb.html",
+            "category": "理财估值新闻"
+          },
+          {
+            "id": "6468c2da4ca2",
+            "title": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
+            "text": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_zxgg/202603/t20260317_854948180.html",
+            "category": "理财估值新闻"
+          },
+          {
+            "id": "bfb03a8748e3",
+            "title": "关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...",
+            "text": "关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_xwzx/xwgg/202607/t20260710_855198329.html",
+            "category": "理财估值新闻"
+          }
+        ]
+      },
+      {
+        "title": "理财行业泛新闻",
+        "items": [
+          {
+            "id": "fe02d45fbe1c",
+            "title": "A股重大调整 今日起实施！（附名单）",
+            "text": "A股重大调整 今日起实施！（附名单）",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202612143954448383.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "b1fd3a30a2bf",
+            "title": "中央财办：要优化相关政策与维护资本市场稳定的协同联动 合力营造股市稳定的良好环境",
+            "text": "中央财办：要优化相关政策与维护资本市场稳定的协同联动 合力营造股市稳定的良好环境",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202612143954747456.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "89a5f2861a13",
+            "title": "证监会：加力发挥“国家队”稳市作用 支持中央汇金公司发挥类“平准基金”功能",
+            "text": "证监会：加力发挥“国家队”稳市作用 支持中央汇金公司发挥类“平准基金”功能",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202612143954760471.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "815a478d0f02",
+            "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+            "text": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "88ecf4f6e47d",
+            "title": "经济日报：稳经济务必稳资本市场",
+            "text": "经济日报：稳经济务必稳资本市场",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202612143954926494.html",
+            "category": "理财行业泛新闻"
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "generated_at": "2026-12-14T13:30:07.040569",
+      "total_fetched": 23,
+      "total_published": 8,
+      "sources_used": [
+        "中国理财网",
+        "东方财富网"
+      ]
+    }
+  },
   "2026-12-10": {
     "date": "2026-12-10",
     "title": "每日理财简报",
