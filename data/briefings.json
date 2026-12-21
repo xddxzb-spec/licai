@@ -1,4 +1,93 @@
 {
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "title": "每日理财简报",
+    "summary": "2026-12-21理财市场关注要点：；估值方面共监测到2条相关动态；来源覆盖中国理财网等渠道；——国家金融监督管理总局发布《理财公司监管评级暂行办法》（中国理财网）；——关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...（中国理财网）；行业动态方面共监测到16条相关新闻；来源覆盖中国理财网、东方财富网等渠道；——周末要闻汇总：证监会召开专家企业家座谈会（东方财富网）；——全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格（东方财富网）；——国家金融监督管理总局指定-全国银行业理财产品信息查询网站（中国理财网）",
+    "sections": [
+      {
+        "title": "理财估值新闻",
+        "items": [
+          {
+            "id": "6468c2da4ca2",
+            "title": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
+            "text": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_zxgg/202603/t20260317_854948180.html",
+            "category": "理财估值新闻"
+          },
+          {
+            "id": "bfb03a8748e3",
+            "title": "关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...",
+            "text": "关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_xwzx/xwgg/202607/t20260710_855198329.html",
+            "category": "理财估值新闻"
+          }
+        ]
+      },
+      {
+        "title": "理财行业泛新闻",
+        "items": [
+          {
+            "id": "9cc1a36d7efd",
+            "title": "周末要闻汇总：证监会召开专家企业家座谈会",
+            "text": "周末要闻汇总：证监会召开专家企业家座谈会",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202612203959829538.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "815a478d0f02",
+            "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+            "text": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "12dfa509bd70",
+            "title": "国家金融监督管理总局指定-全国银行业理财产品信息查询网站",
+            "text": "国家金融监督管理总局指定-全国银行业理财产品信息查询网站",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_gywm/wzjs/wzjj/",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "607a817a4f33",
+            "title": "理财行业统一信息披露平台9月1日全面上线运行",
+            "text": "理财行业统一信息披露平台9月1日全面上线运行",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_zxgg/202609/t20260903_855384072.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "a8c3ad9fe099",
+            "title": "中国银行业理财市场半年报告（2026年上）",
+            "text": "中国银行业理财市场半年报告（2026年上）",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_zxgg/202607/t20260728_855246758.html",
+            "category": "理财行业泛新闻"
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "generated_at": "2026-12-21T04:57:40.699094",
+      "total_fetched": 19,
+      "total_published": 7,
+      "sources_used": [
+        "中国理财网",
+        "东方财富网"
+      ]
+    }
+  },
   "2026-12-17": {
     "date": "2026-12-17",
     "title": "每日理财简报",
@@ -4917,104 +5006,6 @@
     "meta": {
       "generated_at": "2026-06-25T04:08:16.080904",
       "total_fetched": 22,
-      "total_published": 8,
-      "sources_used": [
-        "东方财富网",
-        "中国理财网"
-      ]
-    }
-  },
-  "2026-06-20": {
-    "date": "2026-06-20",
-    "title": "每日理财简报",
-    "summary": "2026-06-20理财市场关注要点：；估值方面共监测到3条相关动态；来源覆盖东方财富网、中国理财网等渠道；——华泰证券：9月前美联储将维持利率不变 年底12月加息概率接近50%（东方财富网）；——国家金融监督管理总局发布《理财公司监管评级暂行办法》（中国理财网）；——国家金融监督管理总局有关司局负责人就《理财公司监管评级暂行办法》答记者问（中国理财网）；行业动态方面共监测到12条相关新闻；来源覆盖中国理财网等渠道；——国家金融监督管理总局指定-全国银行业理财产品信息查询网站（中国理财网）；——银行业理财登记托管中心有限公司关于做好中国理财网·理财行业统一信息披露平台验收工作的通知（中国理财网）；——中国银行业理财市场季度报告（2026年一季度）（中国理财网）",
-    "sections": [
-      {
-        "title": "理财估值新闻",
-        "items": [
-          {
-            "id": "5588eea3a112",
-            "title": "华泰证券：9月前美联储将维持利率不变 年底12月加息概率接近50%",
-            "text": "华泰证券：9月前美联储将维持利率不变 年底12月加息概率接近50%",
-            "source": "东方财富网",
-            "siteUrl": "https://www.eastmoney.com/",
-            "url": "https://finance.eastmoney.com/a/202606183775303075.html",
-            "category": "理财估值新闻"
-          },
-          {
-            "id": "6468c2da4ca2",
-            "title": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
-            "text": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财估值新闻"
-          },
-          {
-            "id": "20965f176877",
-            "title": "国家金融监督管理总局有关司局负责人就《理财公司监管评级暂行办法》答记者问",
-            "text": "国家金融监督管理总局有关司局负责人就《理财公司监管评级暂行办法》答记者问",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财估值新闻"
-          }
-        ]
-      },
-      {
-        "title": "理财行业泛新闻",
-        "items": [
-          {
-            "id": "12dfa509bd70",
-            "title": "国家金融监督管理总局指定-全国银行业理财产品信息查询网站",
-            "text": "国家金融监督管理总局指定-全国银行业理财产品信息查询网站",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "https://www.chinawealth.com.cn/lc_gywm/wzjs/wzjj/",
-            "category": "理财行业泛新闻"
-          },
-          {
-            "id": "ffeff339febc",
-            "title": "银行业理财登记托管中心有限公司关于做好中国理财网·理财行业统一信息披露平台验收工作的通知",
-            "text": "银行业理财登记托管中心有限公司关于做好中国理财网·理财行业统一信息披露平台验收工作的通知",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财行业泛新闻"
-          },
-          {
-            "id": "ba5d01419cca",
-            "title": "中国银行业理财市场季度报告（2026年一季度）",
-            "text": "中国银行业理财市场季度报告（2026年一季度）",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财行业泛新闻"
-          },
-          {
-            "id": "1900f96c07b6",
-            "title": "中国银行业理财市场年度报告（2025年）",
-            "text": "中国银行业理财市场年度报告（2025年）",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财行业泛新闻"
-          },
-          {
-            "id": "e18a6b0aa6d8",
-            "title": "关于更新完善理财产品中央数据交换平台数据交换协议的通知",
-            "text": "关于更新完善理财产品中央数据交换平台数据交换协议的通知",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财行业泛新闻"
-          }
-        ]
-      }
-    ],
-    "meta": {
-      "generated_at": "2026-06-20T04:20:26.769423",
-      "total_fetched": 19,
       "total_published": 8,
       "sources_used": [
         "东方财富网",
