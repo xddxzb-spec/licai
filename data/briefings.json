@@ -1,4 +1,93 @@
 {
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "title": "每日理财简报",
+    "summary": "2026-12-28理财市场关注要点：；估值方面共监测到2条相关动态；来源覆盖中国理财网等渠道；——国家金融监督管理总局发布《理财公司监管评级暂行办法》（中国理财网）；——关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...（中国理财网）；行业动态方面共监测到20条相关新闻；来源覆盖东方财富网、中国理财网等渠道；——周末要闻汇总：证监会与央行、国资委等交流 谋划出台更多增量政策（东方财富网）；——百余家公司被立案、16倍“妖股”遭重罚 2026上市公司再遇强监管（东方财富网）；——如何做好家庭资产规划？读懂波动，找到适配自己的理财方案｜对话《截胡不截财》Jeff × 亘曦资产洪慧梅（东方财富网）",
+    "sections": [
+      {
+        "title": "理财估值新闻",
+        "items": [
+          {
+            "id": "6468c2da4ca2",
+            "title": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
+            "text": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_zxgg/202603/t20260317_854948180.html",
+            "category": "理财估值新闻"
+          },
+          {
+            "id": "bfb03a8748e3",
+            "title": "关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...",
+            "text": "关于举办“防风险 强监管 开新局——金融强国与债券市场高质量发展”主题征文活动...",
+            "source": "中国理财网",
+            "siteUrl": "https://www.chinawealth.com.cn/",
+            "url": "https://www.chinawealth.com.cn/lc_xwzx/xwgg/202607/t20260710_855198329.html",
+            "category": "理财估值新闻"
+          }
+        ]
+      },
+      {
+        "title": "理财行业泛新闻",
+        "items": [
+          {
+            "id": "b3f539fad1b6",
+            "title": "周末要闻汇总：证监会与央行、国资委等交流 谋划出台更多增量政策",
+            "text": "周末要闻汇总：证监会与央行、国资委等交流 谋划出台更多增量政策",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202612273965194558.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "1e22ab7225ae",
+            "title": "百余家公司被立案、16倍“妖股”遭重罚 2026上市公司再遇强监管",
+            "text": "百余家公司被立案、16倍“妖股”遭重罚 2026上市公司再遇强监管",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202612273965259913.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "bb5b88e76d66",
+            "title": "如何做好家庭资产规划？读懂波动，找到适配自己的理财方案｜对话《截胡不截财》Jeff × 亘曦资产洪慧梅",
+            "text": "如何做好家庭资产规划？读懂波动，找到适配自己的理财方案｜对话《截胡不截财》Jeff × 亘曦资产洪慧梅",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202611133930924997.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "815a478d0f02",
+            "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+            "text": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+            "category": "理财行业泛新闻"
+          },
+          {
+            "id": "9484e7a32ee6",
+            "title": "谁拿了大结果？谁最烧心？速览2026年A股表现",
+            "text": "谁拿了大结果？谁最烧心？速览2026年A股表现",
+            "source": "东方财富网",
+            "siteUrl": "https://www.eastmoney.com/",
+            "url": "https://topic.eastmoney.com/detail/zbscpd2026.html",
+            "category": "理财行业泛新闻"
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "generated_at": "2026-12-28T05:45:04.313469",
+      "total_fetched": 23,
+      "total_published": 7,
+      "sources_used": [
+        "东方财富网",
+        "中国理财网"
+      ]
+    }
+  },
   "2026-12-24": {
     "date": "2026-12-24",
     "title": "每日理财简报",
@@ -4926,95 +5015,6 @@
     "meta": {
       "generated_at": "2026-07-02T04:04:59.317572",
       "total_fetched": 21,
-      "total_published": 7,
-      "sources_used": [
-        "东方财富网",
-        "中国理财网"
-      ]
-    }
-  },
-  "2026-06-29": {
-    "date": "2026-06-29",
-    "title": "每日理财简报",
-    "summary": "2026-06-29理财市场关注要点：；估值方面共监测到2条相关动态；来源覆盖东方财富网、中国理财网等渠道；——十大机构论市：近期A股走势更具韧性 部分非AI低估值板块已有修复基础（东方财富网）；——国家金融监督管理总局发布《理财公司监管评级暂行办法》（中国理财网）；行业动态方面共监测到15条相关新闻；来源覆盖东方财富网、中国理财网等渠道；——19家A股上市公司发布上半年业绩预告 多家公司预计净利同比增长超100%（东方财富网）；——【首席说】东方财富证券研究所副所长、首席策略官陈果：美国AI行情进入深水区？A股迎来再平衡！（东方财富网）；——国家金融监督管理总局指定-全国银行业理财产品信息查询网站（中国理财网）",
-    "sections": [
-      {
-        "title": "理财估值新闻",
-        "items": [
-          {
-            "id": "1efb85d1f703",
-            "title": "十大机构论市：近期A股走势更具韧性 部分非AI低估值板块已有修复基础",
-            "text": "十大机构论市：近期A股走势更具韧性 部分非AI低估值板块已有修复基础",
-            "source": "东方财富网",
-            "siteUrl": "https://www.eastmoney.com/",
-            "url": "https://finance.eastmoney.com/a/202606283785574171.html",
-            "category": "理财估值新闻"
-          },
-          {
-            "id": "6468c2da4ca2",
-            "title": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
-            "text": "国家金融监督管理总局发布《理财公司监管评级暂行办法》",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财估值新闻"
-          }
-        ]
-      },
-      {
-        "title": "理财行业泛新闻",
-        "items": [
-          {
-            "id": "8428121b7104",
-            "title": "19家A股上市公司发布上半年业绩预告 多家公司预计净利同比增长超100%",
-            "text": "19家A股上市公司发布上半年业绩预告 多家公司预计净利同比增长超100%",
-            "source": "东方财富网",
-            "siteUrl": "https://www.eastmoney.com/",
-            "url": "https://finance.eastmoney.com/a/202606283785612646.html",
-            "category": "理财行业泛新闻"
-          },
-          {
-            "id": "7b546f66a104",
-            "title": "【首席说】东方财富证券研究所副所长、首席策略官陈果：美国AI行情进入深水区？A股迎来再平衡！",
-            "text": "【首席说】东方财富证券研究所副所长、首席策略官陈果：美国AI行情进入深水区？A股迎来再平衡！",
-            "source": "东方财富网",
-            "siteUrl": "https://www.eastmoney.com/",
-            "url": "https://finance.eastmoney.com/a/202606293786390320.html",
-            "category": "理财行业泛新闻"
-          },
-          {
-            "id": "12dfa509bd70",
-            "title": "国家金融监督管理总局指定-全国银行业理财产品信息查询网站",
-            "text": "国家金融监督管理总局指定-全国银行业理财产品信息查询网站",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "https://www.chinawealth.com.cn/lc_gywm/wzjs/wzjj/",
-            "category": "理财行业泛新闻"
-          },
-          {
-            "id": "ffeff339febc",
-            "title": "银行业理财登记托管中心有限公司关于做好中国理财网·理财行业统一信息披露平台验收工作的通知",
-            "text": "银行业理财登记托管中心有限公司关于做好中国理财网·理财行业统一信息披露平台验收工作的通知",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财行业泛新闻"
-          },
-          {
-            "id": "ba5d01419cca",
-            "title": "中国银行业理财市场季度报告（2026年一季度）",
-            "text": "中国银行业理财市场季度报告（2026年一季度）",
-            "source": "中国理财网",
-            "siteUrl": "https://www.chinawealth.com.cn/",
-            "url": "",
-            "category": "理财行业泛新闻"
-          }
-        ]
-      }
-    ],
-    "meta": {
-      "generated_at": "2026-06-29T04:42:45.998968",
-      "total_fetched": 20,
       "total_published": 7,
       "sources_used": [
         "东方财富网",
